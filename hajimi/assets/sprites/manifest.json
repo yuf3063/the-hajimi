@@ -1,0 +1,131 @@
+{
+  "_version": 2,
+  "idle": {
+    "file": "idle.png",
+    "width": 382,
+    "height": 696,
+    "axis_x_ratio": 0.5096
+  },
+  "idle_blink": {
+    "file": "idle_blink.png",
+    "width": 382,
+    "height": 696,
+    "axis_x_ratio": 0.5096
+  },
+  "happy": {
+    "file": "happy.png",
+    "width": 371,
+    "height": 696,
+    "axis_x_ratio": 0.4991
+  },
+  "proud": {
+    "file": "proud.png",
+    "width": 371,
+    "height": 696,
+    "axis_x_ratio": 0.5767
+  },
+  "curious": {
+    "file": "curious.png",
+    "width": 372,
+    "height": 696,
+    "axis_x_ratio": 0.5027
+  },
+  "drag": {
+    "file": "drag.png",
+    "width": 385,
+    "height": 696,
+    "axis_x_ratio": 0.5281
+  },
+  "perch": {
+    "file": "perch.png",
+    "width": 377,
+    "height": 696,
+    "axis_x_ratio": 0.4767,
+    "perch_y_ratio": 0.57
+  },
+  "thinking": {
+    "file": "thinking.png",
+    "width": 384,
+    "height": 696,
+    "axis_x_ratio": 0.4962
+  },
+  "shy_sad": {
+    "file": "shy_sad.png",
+    "width": 366,
+    "height": 696,
+    "axis_x_ratio": 0.5005
+  },
+  "wink_peace": {
+    "file": "wink_peace.png",
+    "width": 375,
+    "height": 696,
+    "axis_x_ratio": 0.51
+  },
+  "eat_fish": {
+    "file": "eat_fish.png",
+    "width": 371,
+    "height": 696,
+    "axis_x_ratio": 0.4991
+  },
+  "music_vibe": {
+    "file": "music_vibe.png",
+    "width": 394,
+    "height": 696,
+    "axis_x_ratio": 0.456
+  },
+  "stretch_yawn": {
+    "file": "stretch_yawn.png",
+    "width": 410,
+    "height": 751,
+    "axis_x_ratio": 0.4891,
+    "height_scale": 1.08
+  },
+  "walk_1": {
+    "file": "walk_1.png",
+    "width": 416,
+    "height": 696,
+    "axis_x_ratio": 0.4105
+  },
+  "walk_2": {
+    "file": "walk_2.png",
+    "width": 415,
+    "height": 696,
+    "axis_x_ratio": 0.3834
+  },
+  "sleepy": {
+    "file": "sleepy.png",
+    "width": 448,
+    "height": 576,
+    "axis_x_ratio": 0.5241
+  },
+  "peek": {
+    "file": "peek.png",
+    "width": 275,
+    "height": 532,
+    "flush_right": true,
+    "axis_x_ratio": 0.5
+  },
+  "kitten": {
+    "file": "kitten.png",
+    "width": 447,
+    "height": 696,
+    "axis_x_ratio": 0.5057
+  },
+  "walk_side": {
+    "file": "walk_side.png",
+    "width": 273,
+    "height": 696,
+    "axis_x_ratio": 0.4866
+  },
+  "sulking": {
+    "file": "sulking.png",
+    "width": 386,
+    "height": 696,
+    "axis_x_ratio": 0.4905
+  },
+  "avatar": {
+    "file": "avatar.png",
+    "width": 256,
+    "height": 256
+  }
+}
